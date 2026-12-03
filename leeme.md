@@ -1,8 +1,9 @@
 ## Daniel Gallegos NC 1392
 ## 🎯 Objetivos de Aprendizaje
-## Configurar un entorno aislado de trabajo en Visual Studio Code para la práctica u3-p9-ml-img-0777.
+## Configurar un entorno aislado de trabajo en Visual Studio Code para la práctica u3-p9-ml-img-1392.
 ## Comprender cómo el Aprendizaje Semisupervisado (Self-Training) utiliza pocos datos etiquetados para "auto-etiquetar" grandes volúmenes de datos desconocidos.
 ## Implementar un detector funcional de fraude financiero desde cero usando scikit-learn.
+![alt text](image-5.png)
 ## Creacion del csv
 ![alt text](image-2.png)
 ## Resumen de etiquetas iniciales
